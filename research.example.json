@@ -1,0 +1,4 @@
+{
+  "features": {"identity": 0.08, "qkv": 0.7, "context": 0.75},
+  "policy": {"low": 0.14, "identity": 0.13, "qkv": 0.45, "context": 0.5}
+}

@@ -1,0 +1,8 @@
+[
+  {"split":"dev","low":0.04,"identity":0.1,"qkv":0.1,"context":0.2,"drift":0,"repairable":0,"expected":"full"},
+  {"split":"dev","low":0.08,"identity":0.1,"qkv":0.2,"context":0.3,"drift":0,"repairable":0,"expected":"full"},
+  {"split":"dev","low":0.2,"identity":0.1,"qkv":0.2,"context":0.2,"drift":1,"repairable":0,"expected":"surface"},
+  {"split":"dev","low":0.3,"identity":0.1,"qkv":0.7,"context":0.8,"drift":1,"repairable":1,"expected":"anchor"},
+  {"split":"dev","low":0.32,"identity":0.1,"qkv":0.8,"context":0.9,"drift":1,"repairable":1,"expected":"anchor"},
+  {"split":"dev","low":0.34,"identity":0.9,"qkv":0.7,"context":0.9,"drift":1,"repairable":0,"expected":"base"}
+]
